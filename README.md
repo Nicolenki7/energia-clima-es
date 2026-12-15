@@ -108,3 +108,7 @@ gh workflow run ingest.yml -f days=365 -f chunk_days=30
 - **Sin base de datos servida**: DuckDB deja el proyecto reproducible sin
   infraestructura. El paso siguiente, si hace falta servir el dato a Power BI en vivo,
   es cargar los marts en Postgres (Supabase).
+
+---
+**Nicolás Zalazar — BI/Data Engineering · Microsoft Fabric DP-600 (to Feb 2028) · SQL Python Power BI**
+Felanitx · remote Spain/EU · [Work Hub · Energía-clima](https://work-hub-data-ops.pages.dev/energia-clima-es/) · [Portfolio](https://nicolenki7.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/nicolas-zalazar-63340923a) · zalazarn046@gmail.com
